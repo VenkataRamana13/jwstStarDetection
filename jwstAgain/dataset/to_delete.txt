@@ -1,0 +1,120 @@
+./MAST_2025-02-06T1701 (1)/MAST_2025-02-06T1706/JWST/jw02732-o001_t001_nircam_clear-f356w/jw02732-o001_t001_nircam_clear-f356w_i2d.fits
+unprocessed_jpgs/train/151.ecsv
+./MAST_2025-02-06T1655 (2)/MAST_2025-02-06T1707/JWST/jw02732-o001_t001_nircam_clear-f200w/jw02732-o001_t001_nircam_clear-f200w_i2d.fits
+unprocessed_jpgs/train/152.ecsv
+./MAST_2025-02-06T1642 (2)/MAST_2025-02-06T1642/JWST/jw02107-o021_t003_miri_f770w/jw02107-o021_t003_miri_f770w_i2d.fits
+unprocessed_jpgs/train/153.ecsv
+./MAST_2025-02-06T1708 (5)/MAST_2025-02-06T1708/JWST/jw03445-o004_t004_miri_f1130w/jw03445-o004_t004_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/154.ecsv
+./MAST_2025-02-06T1710 (2)/MAST_2025-02-06T1710/JWST/jw03445-o006_t006_miri_f560w/jw03445-o006_t006_miri_f560w_i2d.fits
+unprocessed_jpgs/train/155.ecsv
+./MAST_2025-02-06T1709 (1)/MAST_2025-02-06T1709/JWST/jw03445-o005_t005_miri_f1130w/jw03445-o005_t005_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/156.ecsv
+./MAST_2025-02-06T1655/MAST_2025-02-06T1707/JWST/jw02732-o001_t001_nircam_clear-f090w/jw02732-o001_t001_nircam_clear-f090w_i2d.fits
+unprocessed_jpgs/train/157.ecsv
+./MAST_2025-02-06T1449 (2)/MAST_2025-02-06T1449/JWST/jw02731-o001_t017_nircam_f444w-f470n/jw02731-o001_t017_nircam_f444w-f470n_i2d.fits
+unprocessed_jpgs/train/158.ecsv
+./MAST_2025-02-06T1650 (1)/MAST_2025-02-06T1650/JWST/jw02666-o007_t004_miri_f2100w/jw02666-o007_t004_miri_f2100w_i2d.fits
+unprocessed_jpgs/train/159.ecsv
+./MAST_2025-02-06T1650 (4)/MAST_2025-02-06T1650/JWST/jw02666-o008_t009_miri_f2550w/jw02666-o008_t009_miri_f2550w_i2d.fits
+unprocessed_jpgs/train/160.ecsv
+./MAST_2025-02-06T1701 (6)/MAST_2025-02-06T1706/JWST/jw02732-o006_t001_miri_f1000w/jw02732-o006_t001_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/161.ecsv
+./MAST_2025-02-06T1710 (4)/MAST_2025-02-06T1710/JWST/jw03445-o007_t007_miri_f1130w/jw03445-o007_t007_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/162.ecsv
+./MAST_2025-02-06T1648 (1)/MAST_2025-02-06T1648/JWST/jw02666-o007_t004_miri_f1500w/jw02666-o007_t004_miri_f1500w_i2d.fits
+unprocessed_jpgs/train/163.ecsv
+./MAST_2025-02-06T1711 (2)/MAST_2025-02-06T1711/JWST/jw02732-o004_t004_miri_f1130w/jw02732-o004_t004_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/164.ecsv
+./MAST_2025-02-06T1701 (5)/MAST_2025-02-06T1706/JWST/jw02732-o002_t001_miri_f770w/jw02732-o002_t001_miri_f770w_i2d.fits
+unprocessed_jpgs/train/165.ecsv
+./MAST_2025-02-06T1704 (1)/MAST_2025-02-06T1706/JWST/jw02732-o006_t001_miri_f770w/jw02732-o006_t001_miri_f770w_i2d.fits
+unprocessed_jpgs/train/166.ecsv
+./MAST_2025-02-06T1701 (4)/MAST_2025-02-06T1706/JWST/jw02732-o002_t001_miri_f1500w/jw02732-o002_t001_miri_f1500w_i2d.fits
+unprocessed_jpgs/train/167.ecsv
+./MAST_2025-02-06T1704/MAST_2025-02-06T1706/JWST/jw02732-o006_t001_miri_f1500w/jw02732-o006_t001_miri_f1500w_i2d.fits
+unprocessed_jpgs/train/168.ecsv
+./MAST_2025-02-07T0237 (1)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f115w/jw01176-o241_t012_nircam_clear-f115w_i2d.fits
+unprocessed_jpgs/train/169.ecsv
+./MAST_2025-02-07T0237 (4)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f277w/jw01176-o241_t012_nircam_clear-f277w_i2d.fits
+unprocessed_jpgs/train/170.ecsv
+./MAST_2025-02-06T1707 (2)/MAST_2025-02-06T1707/JWST/jw03445-o001_t001_miri_f1130w/jw03445-o001_t001_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/171.ecsv
+./MAST_2025-02-06T1711 (1)/MAST_2025-02-06T1711/JWST/jw02732-o004_t004_miri_f770w/jw02732-o004_t004_miri_f770w_i2d.fits
+unprocessed_jpgs/train/172.ecsv
+./MAST_2025-02-06T1651 (2)/MAST_2025-02-06T1651/JWST/jw02107-o040_t018_miri_f770w/jw02107-o040_t018_miri_f770w_i2d.fits
+unprocessed_jpgs/train/173.ecsv
+./MAST_2025-02-06T1642 (1)/MAST_2025-02-06T1642/JWST/jw02107-o021_t003_miri_f770w/jw02107-o021_t003_miri_f770w_i2d.fits
+unprocessed_jpgs/train/174.ecsv
+./MAST_2025-02-06T1649 (3)/MAST_2025-02-06T1649/JWST/jw02666-o007_t004_miri_f1280w/jw02666-o007_t004_miri_f1280w_i2d.fits
+unprocessed_jpgs/train/175.ecsv
+./MAST_2025-02-07T0237 (7)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f444w/jw01176-o241_t012_nircam_clear-f444w_i2d.fits
+unprocessed_jpgs/train/176.ecsv
+./MAST_2025-02-06T1450 (5)/MAST_2025-02-06T1450/JWST/jw02731-o002_t017_miri_f1800w/jw02731-o002_t017_miri_f1800w_i2d.fits
+unprocessed_jpgs/train/177.ecsv
+./MAST_2025-02-06T1707 (1)/MAST_2025-02-06T1707/JWST/jw03445-o001_t001_miri_f1000w/jw03445-o001_t001_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/178.ecsv
+./MAST_2025-02-06T1701 (2)/MAST_2025-02-06T1706/JWST/jw02732-o001_t001_nircam_clear-f444w/jw02732-o001_t001_nircam_clear-f444w_i2d.fits
+unprocessed_jpgs/train/179.ecsv
+./MAST_2025-02-06T1708 (1)/MAST_2025-02-06T1708/JWST/jw03445-o002_t002_miri_f1000w/jw03445-o002_t002_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/180.ecsv
+./MAST_2025-02-06T1710 (1)/MAST_2025-02-06T1710/JWST/jw03445-o006_t006_miri_f1130w/jw03445-o006_t006_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/181.ecsv
+./MAST_2025-02-06T1705/MAST_2025-02-06T1706/JWST/jw03445-o001_t001_miri_f1000w/jw03445-o001_t001_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/182.ecsv
+./MAST_2025-02-06T1701/MAST_2025-02-06T1707/JWST/jw02732-o001_t001_nircam_clear-f277w/jw02732-o001_t001_nircam_clear-f277w_i2d.fits
+unprocessed_jpgs/train/183.ecsv
+./MAST_2025-02-06T1649 (1)/MAST_2025-02-06T1649/JWST/jw02666-o007_t004_miri_f2550w/jw02666-o007_t004_miri_f2550w_i2d.fits
+unprocessed_jpgs/train/184.ecsv
+./MAST_2025-02-07T0237 (5)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f356w/jw01176-o241_t012_nircam_clear-f356w_i2d.fits
+unprocessed_jpgs/train/185.ecsv
+./MAST_2025-02-06T1626 (1)/MAST_2025-02-06T1626/JWST/jw05398-c1024_t000_nircam_clear-f150w/jw05398-c1024_t000_nircam_clear-f150w_i2d.fits
+unprocessed_jpgs/train/186.ecsv
+./MAST_2025-02-06T1708 (4)/MAST_2025-02-06T1708/JWST/jw03445-o004_t004_miri_f1000w/jw03445-o004_t004_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/187.ecsv
+./MAST_2025-02-06T1655 (1)/MAST_2025-02-06T1707/JWST/jw02732-o001_t001_nircam_clear-f150w/jw02732-o001_t001_nircam_clear-f150w_i2d.fits
+unprocessed_jpgs/train/188.ecsv
+./MAST_2025-02-06T1649 (2)/MAST_2025-02-06T1649/JWST/jw02666-o007_t004_miri_f1000w/jw02666-o007_t004_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/189.ecsv
+./MAST_2025-02-06T1651 (1)/MAST_2025-02-06T1651/JWST/jw02107-o040_t018_miri_f2100w/jw02107-o040_t018_miri_f2100w_i2d.fits
+unprocessed_jpgs/train/190.ecsv
+./MAST_2025-02-06T1450 (4)/MAST_2025-02-06T1450/JWST/jw02731-o002_t017_miri_f1280w/jw02731-o002_t017_miri_f1280w_i2d.fits
+unprocessed_jpgs/train/191.ecsv
+./MAST_2025-02-06T1449 (1)/MAST_2025-02-06T1449/JWST/jw02731-o001_t017_nircam_clear-f090w/jw02731-o001_t017_nircam_clear-f090w_i2d.fits
+unprocessed_jpgs/train/192.ecsv
+./MAST_2025-02-06T1710 (3)/MAST_2025-02-06T1710/JWST/jw03445-o007_t007_miri_f560w/jw03445-o007_t007_miri_f560w_i2d.fits
+unprocessed_jpgs/train/193.ecsv
+./MAST_2025-02-07T0237 (3)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f200w/jw01176-o241_t012_nircam_clear-f200w_i2d.fits
+unprocessed_jpgs/train/194.ecsv
+./MAST_2025-02-07T0237 (6)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f410m/jw01176-o241_t012_nircam_clear-f410m_i2d.fits
+unprocessed_jpgs/train/195.ecsv
+./MAST_2025-02-06T1643 (1)/MAST_2025-02-06T1643/JWST/jw01995-o006_t006_niriss_clear-f115w/jw01995-o006_t006_niriss_clear-f115w_i2d.fits
+unprocessed_jpgs/train/196.ecsv
+./MAST_2025-02-07T0237 (2)/MAST_2025-02-07T0237/JWST/jw01176-o241_t012_nircam_clear-f150w/jw01176-o241_t012_nircam_clear-f150w_i2d.fits
+unprocessed_jpgs/train/197.ecsv
+./MAST_2025-02-06T1701 (3)/MAST_2025-02-06T1706/JWST/jw02732-o002_t001_miri_f1000w/jw02732-o002_t001_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/198.ecsv
+./MAST_2025-02-06T1650 (3)/MAST_2025-02-06T1650/JWST/jw02666-o007_t004_miri_f1800w/jw02666-o007_t004_miri_f1800w_i2d.fits
+unprocessed_jpgs/train/199.ecsv
+./MAST_2025-02-06T1626 (2)/MAST_2025-02-06T1626/JWST/jw05398-c1024_t000_nircam_clear-f444w/jw05398-c1024_t000_nircam_clear-f444w_i2d.fits
+unprocessed_jpgs/train/200.ecsv
+./MAST_2025-02-06T1708 (6)/MAST_2025-02-06T1708/JWST/jw03445-o004_t004_miri_f560w/jw03445-o004_t004_miri_f560w_i2d.fits
+unprocessed_jpgs/train/201.ecsv
+./MAST_2025-02-06T1406/MAST_2025-02-06T1447/JWST/jw01334-o001_t001_niriss_clear-f150w/jw01334-o001_t001_niriss_clear-f150w_i2d.fits
+unprocessed_jpgs/train/202.ecsv
+./MAST_2025-02-06T1650 (2)/MAST_2025-02-06T1650/JWST/jw02666-o007_t004_miri_f1130w/jw02666-o007_t004_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/203.ecsv
+./MAST_2025-02-06T1709 (2)/MAST_2025-02-06T1709/JWST/jw03445-o005_t005_miri_f560w/jw03445-o005_t005_miri_f560w_i2d.fits
+unprocessed_jpgs/train/204.ecsv
+./MAST_2025-02-06T1708 (7)/MAST_2025-02-06T1708/JWST/jw03445-o005_t005_miri_f1000w/jw03445-o005_t005_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/205.ecsv
+./MAST_2025-02-06T1450 (1)/MAST_2025-02-06T1450/JWST/jw02731-o001_t017_nircam_clear-f444w/jw02731-o001_t017_nircam_clear-f444w_i2d.fits
+unprocessed_jpgs/train/206.ecsv
+./MAST_2025-02-06T1708 (2)/MAST_2025-02-06T1708/JWST/jw03445-o002_t002_miri_f1130w/jw03445-o002_t002_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/207.ecsv
+./MAST_2025-02-06T1711 (3)/MAST_2025-02-06T1711/JWST/jw02732-o004_t004_miri_f1000w/jw02732-o004_t004_miri_f1000w_i2d.fits
+unprocessed_jpgs/train/208.ecsv
+./MAST_2025-02-06T1450 (2)/MAST_2025-02-06T1450/JWST/jw02731-o002_t017_miri_f770w/jw02731-o002_t017_miri_f770w_i2d.fits
+unprocessed_jpgs/train/209.ecsv
+./MAST_2025-02-06T1450 (3)/MAST_2025-02-06T1450/JWST/jw02731-o002_t017_miri_f1130w/jw02731-o002_t017_miri_f1130w_i2d.fits
+unprocessed_jpgs/train/210.ecsv
